@@ -1,1 +1,10 @@
-{"name":"missao-abissal","version":"1.0.0","scripts":{"start":"node server.js"},"engines":{"node":">=18"}}
+{
+  "name": "missao-abissal",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
